@@ -89,4 +89,3 @@ percentual_cruazado.rename(columns = cor, inplace = True)
 
 print(percentual_cruazado)
 
-# 6:11
